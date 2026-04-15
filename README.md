@@ -1,24 +1,24 @@
-# README
+# 🌦 Weather App
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A modern Weather Application built using Ruby on Rails and OpenWeather API.
 
-Things you may want to cover:
+---
 
-* Ruby version
+## 🚀 Features
 
-* System dependencies
+- Search weather by city  
+- Real-time temperature data  
+- Weather condition display  
+- Clean and centered UI  
 
-* Configuration
+---
 
-* Database creation
+## 🛠 Tech Stack
 
-* Database initialization
+- Ruby on Rails  
+- HTML, CSS  
+- OpenWeather API  
 
-* How to run the test suite
+---
 
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## 📌 Future Improvements
