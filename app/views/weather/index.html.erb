@@ -1,0 +1,14 @@
+<div class="container">
+  <h1>🌦 Weather App</h1>
+
+  <%= form_tag root_path, method: :get do %>
+    <%= text_field_tag :city, params[:city], placeholder: "Enter city" %>
+    <%= submit_tag "Search" %>
+  <% end %>
+
+  <% if @data && @data["main"] %>
+    <h2><%= @data["name"] %></h2>
+    <p>🌡 Temperature: <%= @data["main"]["temp"] %> °C</p>
+    <p>🌥 Weather: <%= @data["weather"][0]["description"] %></p>
+  <% end %>
+</div>
